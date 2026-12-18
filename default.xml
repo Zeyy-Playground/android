@@ -1103,5 +1103,7 @@
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
 
+  <project path="vendor/gapps" name="Zeyy-Playground/vendor_gapps" revision="cinnamonbun" remote="github" />
+
   <include name="snippets/lineage.xml" />
 </manifest>
